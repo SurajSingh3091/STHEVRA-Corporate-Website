@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head id="document-head">
+
+    <!-- =====================================================
+         DOCUMENT METADATA
+    ====================================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="STHEVRA Technologies delivers quality engineering, intelligent test automation, API testing, performance engineering and technology consulting.">
+
+    <meta name="keywords"
+        content="Quality Engineering, Software Testing, Test Automation, API Testing, AI Testing, DevTestOps">
+
+    <meta name="author" content="STHEVRA Technologies">
+
+    <meta name="theme-color" content="#FFFFFF">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <title>STHEVRA Technologies | Quality Engineering &amp; Innovation</title>
+
+
+    <!-- =====================================================
+         EXTERNAL STYLESHEETS
+    ====================================================== -->
+
+    <!-- Bootstrap CSS Framework -->
+    <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link id="google-fonts" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- =====================================================
+         CUSTOM STYLESHEETS
+    ====================================================== -->
+
+    <link id="main-stylesheet" href="css/style.css" rel="stylesheet">
+
+</head>
+
+
+<body id="website-body">
+
+
+    <!-- =====================================================
+         HEADER
+         Contains company branding and primary navigation.
+    ====================================================== -->
+
+    <header id="website-header">
+
+        <!-- ================= PRIMARY NAVIGATION ================= -->
+
+        <nav id="main-navigation" class="navbar navbar-expand-lg navbar-light sticky-top"
+            aria-label="Primary navigation">
+
+            <div id="navigation-container" class="container-fluid">
+
+                <!-- ================= THEME SWITCHER ================= -->
+
+                <div id="theme-preference-bar" aria-label="Theme settings">
+
+                    <div id="theme-switcher" role="group" aria-label="Website theme preference">
+
+                        <!-- Light Theme -->
+                        <button id="theme-light" class="theme-button" type="button" data-theme-choice="light"
+                            aria-label="Light theme" aria-pressed="false" title="Light theme">
+
+                            <svg class="theme-icon theme-icon-light" xmlns="http://www.w3.org/2000/svg" width="18"
+                                height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="4" />
+                                <path d="M12 2v2" />
+                                <path d="M12 20v2" />
+                                <path d="m4.93 4.93 1.42 1.42" />
+                                <path d="m17.65 17.65 1.42 1.42" />
+                                <path d="M2 12h2" />
+                                <path d="M20 12h2" />
+                                <path d="m6.35 17.65-1.42 1.42" />
+                                <path d="m19.07 4.93-1.42 1.42" />
+                            </svg>
+
+                        </button>
+
+                        <!-- Dark Theme -->
+                        <button id="theme-dark" class="theme-button" type="button" data-theme-choice="dark"
+                            aria-label="Dark theme" aria-pressed="false" title="Dark theme">
+
+                            <svg class="theme-icon theme-icon-dark" xmlns="http://www.w3.org/2000/svg" width="18"
+                                height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.463.402.807a6.5 6.5 0 0 0 8.268 8.268c.344-.215.829-.003.803.397" />
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- ================= END THEME SWITCHER ================= -->
+
+
+
+
+                <!-- Company Branding -->
+                <a id="company-brand" class="navbar-brand" href="index.html" aria-label="STHEVRA Technologies - Home">
+
+                    <img id="company-logo" src="assets/images/logo/sthevra-logo-light.png"
+                        data-logo-light="assets/images/logo/sthevra-logo-light.png"
+                        data-logo-dark="assets/images/logo/sthevra-logo-dark.png" alt="STHEVRA Technologies">
+
+                    <!-- Company Tagline with Decorative Lines -->
+                    <!-- Company Tagline -->
+                    <span id="company-tagline">
+
+                        <span id="tagline-text">
+                            Rooted in Engineering. Evolving with
+                            <span id="tagline-highlight">Intelligence.</span>
+                        </span>
+
+                    </span>
+
+                </a>
+
+
+                <!-- Mobile Navigation Toggle -->
+                <button id="navigation-toggle" class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navigation-menu" aria-controls="navigation-menu" aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+
+                <!-- Navigation Menu -->
+                <div id="navigation-menu" class="collapse navbar-collapse">
+
+                    <ul id="navigation-links" class="navbar-nav ms-auto align-items-lg-center">
+
+                        <!-- Home -->
+                        <li id="navigation-item-home" class="nav-item">
+
+                            <a id="navigation-link-home" class="nav-link active" href="index.html" aria-current="page">
+                                Home
+                            </a>
+
+                        </li>
+
+
+                        <!-- About Us -->
+                        <li id="navigation-item-about" class="nav-item">
+
+                            <a id="navigation-link-about" class="nav-link" href="pages/about.html">
+                                About Us
+                            </a>
+
+                        </li>
+
+
+                        <!-- Services -->
+                        <li id="navigation-item-services" class="nav-item">
+
+                            <a id="navigation-link-services" class="nav-link" href="pages/services.html">
+                                Services
+                            </a>
+
+                        </li>
+
+
+                        <!-- AI & Innovation -->
+                        <li id="navigation-item-innovation" class="nav-item">
+
+                            <a id="navigation-link-innovation" class="nav-link" href="pages/ai-innovation.html">
+                                AI &amp; Innovation
+                            </a>
+
+                        </li>
+
+
+                        <!-- Industries -->
+                        <li id="navigation-item-industries" class="nav-item">
+
+                            <a id="navigation-link-industries" class="nav-link" href="pages/industries.html">
+                                Industries
+                            </a>
+
+                        </li>
+
+
+                        <!-- Insights -->
+                        <li id="navigation-item-insights" class="nav-item">
+
+                            <a id="navigation-link-insights" class="nav-link" href="pages/insights.html">
+                                Insights
+                            </a>
+
+                        </li>
+
+
+                        <!-- Careers -->
+                        <li id="navigation-item-careers" class="nav-item">
+
+                            <a id="navigation-link-careers" class="nav-link" href="pages/careers.html">
+                                Careers
+                            </a>
+
+                        </li>
+
+
+                        <!-- Primary Business Enquiry CTA -->
+                        <li id="navigation-item-contact" class="nav-item ms-lg-3">
+
+                            <a id="navigation-link-contact" class="btn btn-primary" href="pages/contact.html">
+                                Let's Talk
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- ================= END PRIMARY NAVIGATION ================= -->
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+         All primary homepage content belongs inside main.
+    ====================================================== -->
+
+    <main id="main-content">
+
+
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section id="hero-section" aria-labelledby="hero-heading">
+
+            <div id="hero-container" class="container-fluid">
+
+                <div id="hero-content">
+
+                    <!-- Hero introduction -->
+
+                    <div id="hero-eyebrow">
+                        QUALITY ENGINEERING &amp; INNOVATION
+                    </div>
+
+
+                    <!-- Main headline -->
+
+                    <h1 id="hero-heading">
+
+                        Engineering Quality.
+
+                        <span id="hero-heading-highlight">
+                            Accelerating Digital Confidence.
+                        </span>
+
+                    </h1>
+
+
+                    <!-- Supporting description -->
+
+                    <p id="hero-description">
+
+                        We help businesses build better software through
+                        intelligent quality engineering, advanced test
+                        automation and AI-driven testing solutions.
+
+                    </p>
+
+
+                    <!-- Primary actions -->
+
+                    <div id="hero-actions">
+
+                        <a id="hero-services-button" class="btn btn-primary" href="pages/services.html">
+
+                            Explore Our Services
+
+                        </a>
+
+
+                        <a id="hero-contact-button" class="btn btn-outline-primary" href="pages/contact.html">
+
+                            Let's Talk
+
+                        </a>
+
+                    </div>
+
+
+
+
+                </div>
+
+
+
+                <!-- Interactive flagship service orbit -->
+
+                <div id="hero-visual" aria-label="STHEVRA's five flagship quality engineering service pillars">
+
+                    <div id="hero-visual-inner">
+
+                        <div class="hero-visual-ring hero-visual-ring-outer"></div>
+                        <div class="hero-visual-ring hero-visual-ring-middle"></div>
+                        <div class="hero-visual-ring hero-visual-ring-inner"></div>
+
+                        <div id="hero-visual-core">
+                            <span>STHEVRA</span>
+                            <small>QUALITY ENGINEERING</small>
+                        </div>
+
+                        <div id="hero-service-orbit">
+
+                            <!-- 1. Digital Product Assurance -->
+                            <div class="hero-service-node hero-service-node-assurance" tabindex="0" role="group"
+                                aria-label="Digital Product Assurance">
+
+                                <div class="hero-service-node-content">
+
+                                    <span class="hero-service-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M12 3 20 6v5c0 5-3.4 8.2-8 10-4.6-1.8-8-5-8-10V6l8-3Z" />
+                                            <path d="m8.5 12 2.2 2.2 4.8-4.8" />
+                                        </svg>
+                                    </span>
+
+                                    <span class="hero-service-name">
+                                        Digital Product<br>Assurance
+                                    </span>
+
+                                    <span class="hero-service-description">
+                                        Functional, exploratory, UAT and regression testing
+                                        for dependable digital products.
+                                    </span>
+
+                                </div>
+                            </div>
+
+
+                            <!-- 2. Automation Engineering -->
+                            <div class="hero-service-node hero-service-node-automation" tabindex="0" role="group"
+                                aria-label="Automation Engineering">
+
+                                <div class="hero-service-node-content">
+
+                                    <span class="hero-service-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="3" y="4" width="18" height="13" rx="2" />
+                                            <path d="M8 21h8M12 17v4M8 9l-2 2 2 2M16 9l2 2-2 2" />
+                                        </svg>
+                                    </span>
+
+                                    <span class="hero-service-name">
+                                        Automation<br>Engineering
+                                    </span>
+
+                                    <span class="hero-service-description">
+                                        Web, mobile and API automation built for
+                                        continuous, reliable delivery.
+                                    </span>
+
+                                </div>
+                            </div>
+
+
+                            <!-- 3. Performance & Reliability Engineering -->
+                            <div class="hero-service-node hero-service-node-performance" tabindex="0" role="group"
+                                aria-label="Performance and Reliability Engineering">
+
+                                <div class="hero-service-node-content">
+
+                                    <span class="hero-service-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M3 18a9 9 0 1 1 18 0" />
+                                            <path d="m12 13 4-4M6 18h12" />
+                                        </svg>
+                                    </span>
+
+                                    <span class="hero-service-name">
+                                        Performance &amp;<br>Reliability
+                                    </span>
+
+                                    <span class="hero-service-description">
+                                        Load, stress, scalability and resilience
+                                        testing for stable performance.
+                                    </span>
+
+                                </div>
+                            </div>
+
+
+                            <!-- 4. Quality Intelligence Platform -->
+                            <div class="hero-service-node hero-service-node-intelligence" tabindex="0" role="group"
+                                aria-label="Quality Intelligence Platform">
+
+                                <div class="hero-service-node-content">
+
+                                    <span class="hero-service-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M4 19V5M4 19h17" />
+                                            <path d="m7 15 4-4 3 2 5-6" />
+                                            <path d="M16 7h3v3" />
+                                        </svg>
+                                    </span>
+
+                                    <span class="hero-service-name">
+                                        Quality Intelligence<br>Platform
+                                    </span>
+
+                                    <span class="hero-service-description">
+                                        STHEVRA QualityPulse: execution analytics,
+                                        quality trends and release insights.
+                                    </span>
+
+                                </div>
+                            </div>
+
+
+                            <!-- 5. QualityFlow AI -->
+                            <div class="hero-service-node hero-service-node-qualityflow" tabindex="0" role="group"
+                                aria-label="QualityFlow AI">
+
+                                <div class="hero-service-node-content">
+
+                                    <span class="hero-service-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                                            stroke-linecap="round" stroke-linejoin="round">
+
+                                            <circle cx="12" cy="12" r="3" />
+                                            <circle cx="5" cy="5" r="2" />
+                                            <circle cx="19" cy="5" r="2" />
+                                            <circle cx="5" cy="19" r="2" />
+                                            <circle cx="19" cy="19" r="2" />
+
+                                            <path d="m7 6.5 3 3.5" />
+                                            <path d="m17 6.5-3 3.5" />
+                                            <path d="m7 17.5 3-3.5" />
+                                            <path d="m17 17.5-3-3.5" />
+
+                                        </svg>
+                                    </span>
+
+                                    <span class="hero-service-name">
+                                        QualityFlow AI
+                                    </span>
+
+                                    <span class="hero-service-description">
+                                        AI-Powered End-to-End Quality Engineering
+                                        Orchestration Framework.
+                                    </span>
+
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <!-- ================= END HERO SECTION ================= -->
+
+        <!-- Why STHEVRA Section -->
+        <section id="why-sthevra-section" class="why-sthevra-section">
+            <div id="why-sthevra-container" class="container why-sthevra-container">
+
+                <div class="why-sthevra-intro">
+                    <span class="why-sthevra-eyebrow">WHY STHEVRA</span>
+
+                    <h2 class="why-sthevra-heading">
+                        Engineering Quality Beyond Testing
+                    </h2>
+
+                    <p class="why-sthevra-description">
+                        A smarter approach to building dependable software and
+                        accelerating digital confidence.
+                    </p>
+                </div>
+
+                <div class="why-sthevra-grid">
+
+                    <!-- Quality-led Engineering -->
+                    <div class="why-sthevra-card">
+                        <div class="why-sthevra-icon">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+
+                        <h3 class="why-sthevra-card-title">
+                            Quality-led Engineering
+                        </h3>
+
+                        <p class="why-sthevra-card-description">
+                            Embedding quality across the development lifecycle
+                            through structured testing, early validation and
+                            continuous improvement.
+                        </p>
+                    </div>
+
+                    <!-- Automation First -->
+                    <div class="why-sthevra-card">
+                        <div class="why-sthevra-icon">
+                            <i class="bi bi-diagram-3"></i>
+                        </div>
+
+                        <h3 class="why-sthevra-card-title">
+                            Automation First
+                        </h3>
+
+                        <p class="why-sthevra-card-description">
+                            Building reusable, scalable automation for faster
+                            feedback, reliable regression and continuous delivery.
+                        </p>
+                    </div>
+
+                    <!-- AI-driven Innovation -->
+                    <div class="why-sthevra-card">
+                        <div class="why-sthevra-icon">
+                            <i class="bi bi-cpu"></i>
+                        </div>
+
+                        <h3 class="why-sthevra-card-title">
+                            AI-driven Innovation
+                        </h3>
+
+                        <p class="why-sthevra-card-description">
+                            Applying intelligent agents and AI-powered workflows
+                            to transform how testing is designed and executed.
+                        </p>
+                    </div>
+
+                    <!-- Measurable Outcomes -->
+                    <div class="why-sthevra-card">
+                        <div class="why-sthevra-icon">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+
+                        <h3 class="why-sthevra-card-title">
+                            Measurable Outcomes
+                        </h3>
+
+                        <p class="why-sthevra-card-description">
+                            Turning execution data into actionable insights for
+                            better quality visibility and release decisions.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="why-sthevra-cta">
+                    <a href="services.html" class="why-sthevra-cta-link">
+                        Explore Our Services
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+        <!-- End Why STHEVRA Section -->
+
+
+
+        <!-- ============================================================
+     WHAT WE DO SECTION
+============================================================ -->
+
+        <section id="what-we-do-section">
+
+            <div class="container" id="what-we-do-container">
+
+                <!-- Section Introduction -->
+                <div class="what-we-do-intro">
+
+                    <span class="what-we-do-eyebrow">WHAT WE DO</span>
+
+                    <h2 class="what-we-do-heading">
+                        Quality Engineering for Every Stage of Delivery
+                    </h2>
+
+                    <p class="what-we-do-description">
+                        From product assurance and intelligent automation to
+                        AI-powered quality solutions, we help organisations
+                        deliver dependable software with confidence.
+                    </p>
+
+                </div>
+
+
+                <!-- Service and Technology Cards -->
+                <div class="what-we-do-grid">
+
+
+                    <!-- 1. Digital Product Assurance -->
+                    <div class="what-we-do-card">
+
+                        <div class="what-we-do-card-heading">
+
+                            <div class="what-we-do-card-icon">
+                                <i class="bi bi-shield-check"></i>
+                            </div>
+
+                            <h3 class="what-we-do-card-title">
+                                Digital Product Assurance
+                            </h3>
+
+                        </div>
+                        <p class="what-we-do-product-name">
+                            Comprehensive testing for dependable digital products.
+                        </p>
+
+                        <ul class="what-we-do-list">
+
+                            <li>
+                                <i class="bi bi-ui-checks"></i>
+                                <span>Functional & Exploratory Testing</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-person-check"></i>
+                                <span>User Acceptance Testing</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-arrow-repeat"></i>
+                                <span>Regression & End-to-End Testing</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-universal-access"></i>
+                                <span>Accessibility Testing</span>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- 2. Automation Engineering -->
+                    <div class="what-we-do-card">
+
+                        <div class="what-we-do-card-heading">
+
+                            <div class="what-we-do-card-icon">
+                                <i class="bi bi-robot"></i>
+                            </div>
+
+                            <h3 class="what-we-do-card-title">
+                                Automation Engineering
+                            </h3>
+
+                        </div>
+
+                        <p class="what-we-do-product-name">
+                            Scalable automation for faster, reliable delivery.
+                        </p>
+                        <ul class="what-we-do-list">
+
+                            <li>
+                                <i class="bi bi-globe2"></i>
+                                <span>Web Automation</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-phone"></i>
+                                <span>Mobile Automation</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-braces"></i>
+                                <span>API Automation</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-diagram-3"></i>
+                                <span>Frameworks & CI/CD Integration</span>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- 3. Performance & Reliability -->
+                    <div class="what-we-do-card">
+
+                        <div class="what-we-do-card-heading">
+
+                            <div class="what-we-do-card-icon">
+                                <i class="bi bi-speedometer2"></i>
+                            </div>
+
+                            <h3 class="what-we-do-card-title">
+                                Performance & Reliability
+                            </h3>
+
+                        </div>
+                        <p class="what-we-do-product-name">
+                            Ensuring speed, stability and scalability.
+                        </p>
+                        <ul class="what-we-do-list">
+
+                            <li>
+                                <i class="bi bi-speedometer2"></i>
+                                <span>Load & Stress Testing</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-graph-up-arrow"></i>
+                                <span>Scalability Testing</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-shield-check"></i>
+                                <span>Resilience Testing</span>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- 4. Quality Intelligence Platform -->
+                    <div class="what-we-do-card">
+
+                        <div class="what-we-do-card-heading">
+
+                            <div class="what-we-do-card-icon">
+                                <i class="bi bi-bar-chart-line"></i>
+                            </div>
+
+                            <h3 class="what-we-do-card-title">
+                                STHEVRA QualityPulse
+                            </h3>
+
+                        </div>
+
+                        <p class="what-we-do-product-name">
+                            Quality Intelligence Platform
+                        </p>
+
+                        <ul class="what-we-do-list">
+
+                            <li>
+                                <i class="bi bi-graph-up"></i>
+                                <span>Execution Analytics</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-activity"></i>
+                                <span>Quality Trends & Failure Insights</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-kanban"></i>
+                                <span>Build & Release Intelligence</span>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- 5. QualityFlow AI -->
+                    <div class="what-we-do-card">
+
+                        <div class="what-we-do-card-heading">
+
+                            <div class="what-we-do-card-icon">
+                                <i class="bi bi-cpu"></i>
+                            </div>
+
+                            <h3 class="what-we-do-card-title">
+                                STHEVRA QualityFlow AI
+                            </h3>
+
+                        </div>
+
+                        <p class="what-we-do-product-name">
+                            AI-powered Quality Engineering Orchestration
+                        </p>
+
+                        <ul class="what-we-do-list">
+
+                            <li>
+                                <i class="bi bi-file-earmark-text"></i>
+                                <span>Requirement Analysis</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-lightbulb"></i>
+                                <span>Test Scenario Generation</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-diagram-3"></i>
+                                <span>Automation Orchestration</span>
+                            </li>
+
+                            <li>
+                                <i class="bi bi-search"></i>
+                                <span>Execution & Failure Analysis</span>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- Services CTA -->
+                <div class="what-we-do-cta">
+
+                    <a href="services.html" class="what-we-do-cta-link">
+                        Explore Our Services
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- END WHAT WE DO SECTION -->
+
+
+        <!-- ================= QUALITY AT EVERY DELIVERY GATE ================= -->
+
+        <section id="engineering-approach-section" aria-labelledby="engineering-approach-heading">
+
+            <div id="engineering-approach-container">
+
+                <!-- Section introduction follows the same left alignment as the section above. -->
+                <div class="engineering-approach-intro">
+
+                    <span class="engineering-approach-eyebrow">
+                        ENGINEERING QUALITY AT EVERY GATE
+                    </span>
+
+                    <h2 id="engineering-approach-heading" class="engineering-approach-heading">
+                        Shift Left. Build Right. Release with Confidence.
+                    </h2>
+
+                    <p class="engineering-approach-description">
+                        We embed quality validation from the first code change,
+                        progressively strengthening build integrity and release
+                        confidence at every delivery gate.
+                    </p>
+
+                </div>
+
+                <!--
+                    The pipeline is built with HTML and CSS rather than a raster image.
+                    JavaScript controls the active, passed and feedback states.
+                -->
+                <div class="quality-pipeline-visual" id="quality-pipeline" aria-label="Gated quality testing pipeline">
+
+                    <!-- Horizontal progress line and moving progress marker. -->
+                    <div class="quality-pipeline-track" aria-hidden="true">
+                        <span class="quality-pipeline-track-line"></span>
+                        <span class="quality-pipeline-traveller"></span>
+                    </div>
+
+                    <ol class="quality-pipeline-stages">
+
+                        <!-- Stage 1: Developer commits a code change. -->
+                        <li class="quality-pipeline-stage pipeline-stage-checkin" data-stage="0">
+                            <span class="quality-pipeline-trigger">
+                                <i class="bi bi-code-slash" aria-hidden="true"></i>
+                                Developer action
+                            </span>
+                            <div class="quality-pipeline-stage-icon" aria-hidden="true">
+                                <i class="bi bi-git"></i>
+                                <span class="quality-pipeline-spinner"></span>
+                                <span class="quality-pipeline-result"><i class="bi bi-check-lg"></i></span>
+                            </div>
+                            <span class="quality-pipeline-stage-index">01</span>
+                            <h3>Code Check-in</h3>
+                            <p>A code change enters the delivery pipeline.</p>
+                            <span class="quality-pipeline-status" aria-live="polite">Waiting for commit</span>
+                        </li>
+
+                        <!-- Stage 2: Sanity validation starts automatically after check-in. -->
+                        <li class="quality-pipeline-stage pipeline-stage-sanity" data-stage="1">
+                            <span class="quality-pipeline-trigger">
+                                <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                                Automatic
+                            </span>
+                            <div class="quality-pipeline-stage-icon" aria-hidden="true">
+                                <i class="bi bi-shield-check"></i>
+                                <span class="quality-pipeline-spinner"></span>
+                                <span class="quality-pipeline-result"><i class="bi bi-check-lg"></i></span>
+                            </div>
+                            <span class="quality-pipeline-stage-index">02</span>
+                            <h3>Sanity</h3>
+                            <p>Early validation catches issues close to the code change.</p>
+                            <span class="quality-pipeline-status" aria-live="polite">Waiting for check-in</span>
+                        </li>
+
+                        <!-- Stage 3: Smoke testing is scheduled for build verification. -->
+                        <li class="quality-pipeline-stage pipeline-stage-smoke" data-stage="2">
+                            <span class="quality-pipeline-trigger">
+                                <i class="bi bi-clock" aria-hidden="true"></i>
+                                Scheduled
+                            </span>
+                            <div class="quality-pipeline-stage-icon" aria-hidden="true">
+                                <i class="bi bi-box-seam"></i>
+                                <span class="quality-pipeline-spinner"></span>
+                                <span class="quality-pipeline-result"><i class="bi bi-check-lg"></i></span>
+                            </div>
+                            <span class="quality-pipeline-stage-index">03</span>
+                            <h3>Smoke</h3>
+                            <p>Critical business journeys are verified in the build.</p>
+                            <span class="quality-pipeline-status" aria-live="polite">Waiting for sanity</span>
+                        </li>
+
+                        <!-- Stage 4: Regression can be started manually or by schedule. -->
+                        <li class="quality-pipeline-stage pipeline-stage-regression" data-stage="3">
+                            <span class="quality-pipeline-trigger">
+                                <i class="bi bi-calendar2-check" aria-hidden="true"></i>
+                                Manual / Scheduled
+                            </span>
+                            <div class="quality-pipeline-stage-icon" aria-hidden="true">
+                                <i class="bi bi-arrow-repeat"></i>
+                                <span class="quality-pipeline-spinner"></span>
+                                <span class="quality-pipeline-result"><i class="bi bi-check-lg"></i></span>
+                            </div>
+                            <span class="quality-pipeline-stage-index">04</span>
+                            <h3>Regression</h3>
+                            <p>Existing functionality is protected before release.</p>
+                            <span class="quality-pipeline-status" aria-live="polite">Waiting for smoke</span>
+                        </li>
+
+                        <!-- Stage 5: Delivery is ready after all quality gates pass. -->
+                        <li class="quality-pipeline-stage pipeline-stage-release" data-stage="4">
+                            <span class="quality-pipeline-trigger">
+                                <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                                Delivery confidence
+                            </span>
+                            <div class="quality-pipeline-stage-icon" aria-hidden="true">
+                                <i class="bi bi-rocket-takeoff"></i>
+                                <span class="quality-pipeline-spinner"></span>
+                                <span class="quality-pipeline-result"><i class="bi bi-check-lg"></i></span>
+                            </div>
+                            <span class="quality-pipeline-stage-index">05</span>
+                            <h3>Release</h3>
+                            <p>Progress with confidence at every delivery gate.</p>
+                            <span class="quality-pipeline-status" aria-live="polite">Awaiting validation</span>
+                        </li>
+
+                    </ol>
+
+                    <!-- Visible feedback loop explains what happens when Sanity finds an issue. -->
+                    <div class="quality-pipeline-feedback" aria-live="polite">
+                        <i class="bi bi-arrow-return-left" aria-hidden="true"></i>
+                        <span class="quality-pipeline-feedback-message">
+                            If Sanity finds an issue, feedback returns to the developer for correction and
+                            re-validation.
+                        </span>
+                    </div>
+
+                    <p class="quality-pipeline-caption">
+                        Continuous validation. Controlled progression. Confident releases.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- END QUALITY AT EVERY DELIVERY GATE -->
+
+        <!-- ================= AI & INNOVATION SECTION ================= -->
+
+        <section id="innovation-section" aria-labelledby="innovation-heading">
+
+            <div id="innovation-container">
+
+                <!-- Section Introduction -->
+                <div class="innovation-intro">
+
+                    <span class="innovation-eyebrow">
+                        INTELLIGENCE IN QUALITY ENGINEERING
+                    </span>
+
+                    <h2 id="innovation-heading">
+                        Turning Quality Challenges into Intelligent Outcomes
+                    </h2>
+
+                    <p class="innovation-description">
+                        From gaining clarity on software quality to accelerating
+                        complex testing activities, we bring intelligence into
+                        every stage of the quality engineering journey.
+                    </p>
+
+                </div>
+
+
+                <!-- QualityPulse -->
+                <div class="innovation-solution innovation-qualitypulse">
+
+                    <div class="innovation-solution-content">
+
+                        <span class="innovation-solution-label">
+                            QUALITY INTELLIGENCE
+                        </span>
+
+                        <h3>STHEVRA QualityPulse</h3>
+
+                        <p>
+                            Quality intelligence that turns execution data into
+                            release confidence.
+                        </p>
+
+
+                        <ul class="innovation-benefits">
+
+                            <li class="innovation-benefit-item">
+                                <span class="innovation-benefit-icon">
+                                    <i class="bi bi-eye" aria-hidden="true"></i>
+                                </span>
+
+                                <div class="innovation-benefit-content">
+                                    <h4>Complete Quality Visibility</h4>
+                                    <p>
+                                        See CVT, BVT and Regression health in one
+                                        consolidated view.
+                                    </p>
+                                </div>
+                            </li>
+
+
+                            <li class="innovation-benefit-item">
+                                <span class="innovation-benefit-icon">
+                                    <i class="bi bi-exclamation-triangle" aria-hidden="true"></i>
+                                </span>
+
+                                <div class="innovation-benefit-content">
+                                    <h4>Identify Quality Risks Early</h4>
+                                    <p>
+                                        Recognise recurring failures and changing
+                                        execution patterns.
+                                    </p>
+                                </div>
+                            </li>
+
+
+                            <li class="innovation-benefit-item">
+                                <span class="innovation-benefit-icon">
+                                    <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
+                                </span>
+
+                                <div class="innovation-benefit-content">
+                                    <h4>Turn Data into Insights</h4>
+                                    <p>
+                                        Make informed decisions using meaningful
+                                        execution trends.
+                                    </p>
+                                </div>
+                            </li>
+
+
+                            <li class="innovation-benefit-item">
+                                <span class="innovation-benefit-icon">
+                                    <i class="bi bi-shield-check" aria-hidden="true"></i>
+                                </span>
+
+                                <div class="innovation-benefit-content">
+                                    <h4>Strengthen Release Confidence</h4>
+                                    <p>
+                                        Understand automation health before
+                                        important release decisions.
+                                    </p>
+                                </div>
+                            </li>
+
+                        </ul>
+
+                        <a href="pages/ai-innovation.html" class="innovation-learn-more">
+                            Discover QualityPulse
+                        </a>
+
+                    </div>
+
+                    <div class="innovation-solution-visual">
+
+                        <img src="assets/images/website/qualitypulse-dashboard-preview.png"
+                            alt="Illustrative STHEVRA QualityPulse dashboard showing test execution metrics, pass rate trends and recent executions"
+                            loading="lazy">
+
+                    </div>
+
+                </div>
+
+
+
+
+                <!-- ================= QUALITYFLOW AI SECTION ================= -->
+
+                <div class="innovation-solution innovation-qualityflow">
+
+                    <!-- LEFT COLUMN: QUALITYFLOW AI CONTENT -->
+                    <div class="innovation-solution-content">
+
+                        <span class="innovation-solution-label">
+                            AI-POWERED QUALITY ENGINEERING
+                        </span>
+
+                        <h3>STHEVRA QualityFlow AI</h3>
+
+                        <p>
+                            An intelligent, agent-driven quality engineering
+                            approach that connects testing activities, reduces
+                            manual effort and accelerates delivery with confidence.
+                        </p>
+
+                        <!-- QualityFlow AI Benefits -->
+                        <ul class="innovation-benefits">
+
+                            <li class="innovation-benefit-item">
+
+                                <span class="innovation-benefit-icon">
+                                    <i class="bi bi-cpu" aria-hidden="true"></i>
+                                </span>
+
+                                <div class="innovation-benefit-content">
+                                    <h4>Intelligent Quality Engineering</h4>
+                                    <p>
+                                        Bring AI-driven intelligence into quality
+                                        activities to support smarter testing decisions.
+                                    </p>
+                                </div>
+
+                            </li>
+
+                            <li class="innovation-benefit-item">
+
+                                <span class="innovation-benefit-icon">
+                                    <i class="bi bi-layers" aria-hidden="true"></i>
+                                </span>
+
+                                <div class="innovation-benefit-content">
+                                    <h4>Connected Testing Activities</h4>
+                                    <p>
+                                        Connect quality engineering activities into
+                                        a more cohesive delivery journey.
+                                    </p>
+                                </div>
+
+                            </li>
+
+                            <li class="innovation-benefit-item">
+
+                                <span class="innovation-benefit-icon">
+                                    <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                                </span>
+
+                                <div class="innovation-benefit-content">
+                                    <h4>Reduced Manual Effort</h4>
+                                    <p>
+                                        Minimise repetitive activities and help teams
+                                        focus on complex quality challenges.
+                                    </p>
+                                </div>
+
+                            </li>
+
+                            <li class="innovation-benefit-item">
+
+                                <span class="innovation-benefit-icon">
+                                    <i class="bi bi-rocket-takeoff" aria-hidden="true"></i>
+                                </span>
+
+                                <div class="innovation-benefit-content">
+                                    <h4>Accelerated Delivery</h4>
+                                    <p>
+                                        Enable faster feedback and more efficient
+                                        quality engineering cycles.
+                                    </p>
+                                </div>
+
+                            </li>
+
+                        </ul>
+
+                        <!-- QualityFlow AI CTA -->
+                        <a href="pages/ai-innovation.html" class="innovation-learn-more">
+
+                            Discover QualityFlow AI
+                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- RIGHT COLUMN: AGENT ORCHESTRATION DIAGRAM -->
+                    <div class="innovation-solution-visual innovation-qualityflow-visual">
+
+                        <img src="assets/images/website/STHEVRA QualityFlow AI Agent Diagram.png"
+                            alt="STHEVRA QualityFlow AI orchestration diagram showing Test Design, Analysis, Automation, Validation and Release Intelligence agents."
+                            loading="lazy">
+
+                    </div>
+
+                </div>
+
+                <!-- ================= END QUALITYFLOW AI SECTION ================= -->
+
+
+
+        </section>
+
+
+
+
+        <!-- ================= CONTACT CTA SECTION ================= -->
+
+        <section id="contact-cta-section" aria-labelledby="contact-cta-heading">
+
+            <div id="contact-cta-container">
+
+                <!-- Section introduction -->
+                <div class="contact-cta-intro">
+
+                    <span class="contact-cta-eyebrow">
+                        READY TO MOVE FORWARD?
+                    </span>
+
+                    <h2 id="contact-cta-heading">
+                        Let's Engineer What's Next.
+                    </h2>
+
+                    <p class="contact-cta-description">
+                        Whether you're strengthening software quality,
+                        scaling test automation or exploring AI-driven
+                        quality engineering, let's discuss how STHEVRA
+                        can help.
+                    </p>
+
+                </div>
+
+
+                <!-- Contact action card -->
+                <div class="contact-cta-panel">
+
+                    <div class="contact-cta-panel-content">
+
+                        <div class="contact-cta-panel-text">
+
+                            <h3>Have a quality engineering challenge?</h3>
+
+                            <p>
+                                Let's explore the right approach together.
+                            </p>
+
+                        </div>
+
+                        <a id="contact-cta-button" class="btn btn-primary" href="pages/contact.html">
+
+                            Let's Talk to Our Team
+
+                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- END CONTACT CTA SECTION -->
+
+    </main>
+
+
+
+    <footer id="website-footer">
+
+        <div id="footer-container">
+
+            <!-- Brand identity -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-brand-name" aria-label="STHEVRA Technologies - Home">
+                    STHEVRA<span>.</span>
+                </a>
+
+                <p class="footer-brand-tagline">
+                    Rooted in Engineering. Evolving with Intelligence.
+                </p>
+
+                <p class="footer-brand-description">
+                    Engineering dependable digital experiences through
+                    quality engineering, intelligent automation and innovation.
+                </p>
+
+            </div>
+
+
+            <!-- Quick navigation -->
+            <div class="footer-navigation">
+
+                <h3 class="footer-column-heading">Explore</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/about.html">About Us</a></li>
+                    <li><a href="pages/services.html">Services</a></li>
+                    <li><a href="pages/ai-innovation.html">AI &amp; Innovation</a></li>
+                    <li><a href="pages/industries.html">Industries</a></li>
+                    <li><a href="pages/insights.html">Insights</a></li>
+                    <li><a href="pages/careers.html">Careers</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Capabilities -->
+            <div class="footer-capabilities">
+
+                <h3 class="footer-column-heading">Our Capabilities</h3>
+
+                <ul>
+                    <li>Digital Product Assurance</li>
+                    <li>Automation Engineering</li>
+                    <li>Performance &amp; Reliability</li>
+                    <li>Quality Intelligence</li>
+                    <li>AI-driven Quality Engineering</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Contact -->
+            <div class="footer-contact">
+
+                <h3 class="footer-column-heading">Let's Connect</h3>
+
+                <p>
+                    Have a quality engineering challenge?
+                    Let's explore how we can help.
+                </p>
+
+                <a href="pages/contact.html" class="footer-contact-link">
+                    Start a Conversation
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+        <div id="footer-bottom">
+
+            <p>
+                &copy; 2027 STHEVRA Technologies. All rights reserved.
+            </p>
+
+            <a href="#main-content" id="footer-back-to-top">
+                Back to Top
+                <i class="bi bi-arrow-up" aria-hidden="true"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <!-- Bootstrap JavaScript Bundle: Includes Popper -->
+    <script id="bootstrap-js"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Application JavaScript -->
+    <script id="main-js" src="js/main.js"></script>
+
+</body>
+
+</html>
