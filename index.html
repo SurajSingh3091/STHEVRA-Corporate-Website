@@ -70,44 +70,17 @@
 
                 <!-- ================= THEME SWITCHER ================= -->
 
-                <div id="theme-preference-bar" aria-label="Theme settings">
+                <div id="theme-preference-bar">
 
-                    <div id="theme-switcher" role="group" aria-label="Website theme preference">
+                    <button id="theme-switcher" class="theme-toggle" type="button" role="switch"
+                        aria-label="Switch to dark theme" aria-checked="false" title="Switch to dark theme">
 
-                        <!-- Light Theme -->
-                        <button id="theme-light" class="theme-button" type="button" data-theme-choice="light"
-                            aria-label="Light theme" aria-pressed="false" title="Light theme">
+                        <span class="theme-toggle-knob"></span>
 
-                            <svg class="theme-icon theme-icon-light" xmlns="http://www.w3.org/2000/svg" width="18"
-                                height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <circle cx="12" cy="12" r="4" />
-                                <path d="M12 2v2" />
-                                <path d="M12 20v2" />
-                                <path d="m4.93 4.93 1.42 1.42" />
-                                <path d="m17.65 17.65 1.42 1.42" />
-                                <path d="M2 12h2" />
-                                <path d="M20 12h2" />
-                                <path d="m6.35 17.65-1.42 1.42" />
-                                <path d="m19.07 4.93-1.42 1.42" />
-                            </svg>
+                        <i id="theme-toggle-icon" class="bi bi-moon-stars-fill" aria-hidden="true">
+                        </i>
 
-                        </button>
-
-                        <!-- Dark Theme -->
-                        <button id="theme-dark" class="theme-button" type="button" data-theme-choice="dark"
-                            aria-label="Dark theme" aria-pressed="false" title="Dark theme">
-
-                            <svg class="theme-icon theme-icon-dark" xmlns="http://www.w3.org/2000/svg" width="18"
-                                height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path
-                                    d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.463.402.807a6.5 6.5 0 0 0 8.268 8.268c.344-.215.829-.003.803.397" />
-                            </svg>
-
-                        </button>
-
-                    </div>
+                    </button>
 
                 </div>
 
@@ -197,26 +170,6 @@
 
                             <a id="navigation-link-industries" class="nav-link" href="pages/industries.html">
                                 Industries
-                            </a>
-
-                        </li>
-
-
-                        <!-- Insights -->
-                        <li id="navigation-item-insights" class="nav-item">
-
-                            <a id="navigation-link-insights" class="nav-link" href="pages/insights.html">
-                                Insights
-                            </a>
-
-                        </li>
-
-
-                        <!-- Careers -->
-                        <li id="navigation-item-careers" class="nav-item">
-
-                            <a id="navigation-link-careers" class="nav-link" href="pages/careers.html">
-                                Careers
                             </a>
 
                         </li>
@@ -1320,8 +1273,12 @@
             <!-- Brand identity -->
             <div class="footer-brand">
 
-                <a href="index.html" class="footer-brand-name" aria-label="STHEVRA Technologies - Home">
-                    STHEVRA<span>.</span>
+                <a href="index.html" class="footer-brand-logo" aria-label="STHEVRA Technologies - Home">
+
+                    <img id="footer-company-logo" src="assets/images/logo/sthevra-logo-light.png"
+                        data-logo-light="assets/images/logo/sthevra-logo-light.png"
+                        data-logo-dark="assets/images/logo/sthevra-logo-dark.png" alt="STHEVRA Technologies">
+
                 </a>
 
                 <p class="footer-brand-tagline">
@@ -1332,6 +1289,14 @@
                     Engineering dependable digital experiences through
                     quality engineering, intelligent automation and innovation.
                 </p>
+
+                <a href="https://www.linkedin.com/company/your-company-page/" class="footer-social-link" target="_blank"
+                    rel="noopener noreferrer" aria-label="Visit STHEVRA on LinkedIn">
+
+                    <i class="bi bi-linkedin" aria-hidden="true"></i>
+                    <span>LinkedIn</span>
+
+                </a>
 
             </div>
 
@@ -1347,8 +1312,6 @@
                     <li><a href="pages/services.html">Services</a></li>
                     <li><a href="pages/ai-innovation.html">AI &amp; Innovation</a></li>
                     <li><a href="pages/industries.html">Industries</a></li>
-                    <li><a href="pages/insights.html">Insights</a></li>
-                    <li><a href="pages/careers.html">Careers</a></li>
                 </ul>
 
             </div>
@@ -1393,11 +1356,12 @@
         <!-- Copyright -->
         <div id="footer-bottom">
 
-            <p>
-                &copy; 2027 STHEVRA Technologies. All rights reserved.
-            </p>
+            <div class="footer-copyright">
+                <p>© 2027 STHEVRA Technologies</p>
+                <span>All rights reserved.</span>
+            </div>
 
-            <a href="#main-content" id="footer-back-to-top">
+            <a href="#top" id="footer-back-to-top">
                 Back to Top
                 <i class="bi bi-arrow-up" aria-hidden="true"></i>
             </a>

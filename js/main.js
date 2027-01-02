@@ -23,11 +23,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const htmlElement = document.documentElement;
 
-    const themeButtons = document.querySelectorAll(
-        "[data-theme-choice]"
-    );
+    // Single Light/Dark theme toggle.
+    const themeToggle = document.getElementById("theme-switcher");
 
-    const companyLogo = document.getElementById("company-logo");
+    // Company logos that change according to the selected theme.
+    const companyLogos = document.querySelectorAll(
+        "[data-logo-light][data-logo-dark]"
+    );
 
 
     // Return the saved theme. Light is the default.
@@ -48,38 +50,59 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // Update the company logo according to the selected theme.
+    // Update all company logos according to the selected theme.
     function updateCompanyLogo(theme) {
 
-        if (!companyLogo) {
-            return;
-        }
+        companyLogos.forEach(function (logo) {
 
-        const lightLogo = companyLogo.dataset.logoLight;
-        const darkLogo = companyLogo.dataset.logoDark;
+            const lightLogo = logo.dataset.logoLight;
+            const darkLogo = logo.dataset.logoDark;
 
-        if (lightLogo && darkLogo) {
-            companyLogo.src = theme === "dark"
+            logo.src = theme === "dark"
                 ? darkLogo
                 : lightLogo;
-        }
+
+        });
+
     }
 
 
-    // Highlight the currently selected theme button.
+    // Update the toggle position, icon and accessibility state.
     function updateActiveThemeButton(theme) {
 
-        themeButtons.forEach(function (button) {
+        if (!themeToggle) {
+            return;
+        }
 
-            const isSelected =
-                button.dataset.themeChoice === theme;
+        const isDarkTheme = theme === "dark";
 
-            button.setAttribute(
-                "aria-pressed",
-                String(isSelected)
-            );
+        const themeIcon = document.getElementById("theme-toggle-icon");
 
-        });
+        themeToggle.setAttribute(
+            "aria-checked",
+            String(isDarkTheme)
+        );
+
+        themeToggle.setAttribute(
+            "aria-label",
+            isDarkTheme
+                ? "Switch to light theme"
+                : "Switch to dark theme"
+        );
+
+        themeToggle.setAttribute(
+            "title",
+            isDarkTheme
+                ? "Switch to light theme"
+                : "Switch to dark theme"
+        );
+
+        if (themeIcon) {
+            themeIcon.className = isDarkTheme
+                ? "bi bi-sun-fill"
+                : "bi bi-moon-stars-fill";
+        }
+
     }
 
 
@@ -96,22 +119,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
         updateActiveThemeButton(selectedTheme);
         updateCompanyLogo(selectedTheme);
+
     }
 
 
-    // Handle clicks on the Light and Dark theme buttons.
-    themeButtons.forEach(function (button) {
+    // Toggle between Light and Dark themes.
+    if (themeToggle) {
 
-        button.addEventListener("click", function () {
+        themeToggle.addEventListener("click", function () {
 
-            const selectedTheme = button.dataset.themeChoice;
+            const currentTheme =
+                htmlElement.getAttribute("data-theme");
 
-            if (
-                selectedTheme !== "light" &&
-                selectedTheme !== "dark"
-            ) {
-                return;
-            }
+            const selectedTheme =
+                currentTheme === "dark" ? "light" : "dark";
 
             try {
                 localStorage.setItem(
@@ -126,7 +147,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         });
 
-    });
+    }
 
 
     // Apply the saved theme when the website loads.
@@ -311,6 +332,7 @@ document.addEventListener("DOMContentLoaded", function () {
         pipelineStages.forEach(function (stage) {
             stage.classList.remove("is-active");
         });
+
         const stage = pipelineStages[stageIndex];
 
         if (!stage) {
@@ -396,7 +418,7 @@ document.addEventListener("DOMContentLoaded", function () {
        1. Sanity detects an issue.
        2. Stage changes to Failed.
        3. Feedback returns to the developer.
-       4. Developer corrects the code.
+       4. Developer corrects the issue.
        5. Sanity runs again.
        6. Pipeline continues after successful validation.
     -------------------------------------------------------- */
@@ -501,7 +523,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     /* --------------------------------------------------------
        02.07 RUN THE NEXT PIPELINE STAGE
-    
+
        Complete the current stage before activating the next one.
        This ensures that only one stage is active at a time.
     -------------------------------------------------------- */
